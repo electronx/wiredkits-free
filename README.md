@@ -1,3 +1,5 @@
+> **Retired: WiredKits now builds Shopify apps. See https://wiredkits.com. This repo is archived and read-only.**
+
 # Starter Kit for Claude Code (free)
 
 [![Starter Kit for Claude Code (free) on AI Agents Listing](https://aiagentslisting.com/starter-kit-for-claude-code-free/badge.svg?claim=29ac55ca64021f5a42e74579b5e451f2)](https://aiagentslisting.com/mcp/starter-kit-for-claude-code-free)
